@@ -4,12 +4,12 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "yarn --cwd packages/react-scripts build",
+    "build": "node init && yarn --cwd packages/react-scripts build",
     "changelog": "lerna-changelog",
     "create-react-kotlin-app": "tasks/cra.sh my-app",
     "e2e": "tasks/e2e-simple.sh",
     "publish": "tasks/release.sh",
-    "start": "yarn --cwd packages/react-scripts start",
+    "start": "node init && yarn --cwd packages/react-scripts start",
     "format": "prettier --trailing-comma es5 --single-quote --write 'packages/*/*.js' 'packages/*/!(node_modules)/**/*.js'",
     "precommit": "lint-staged"
   },
